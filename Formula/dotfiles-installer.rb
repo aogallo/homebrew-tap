@@ -5,13 +5,13 @@
 class DotfilesInstaller < Formula
   desc "Guided installer for aogallo's minimal macOS dotfiles"
   homepage "https://github.com/aogallo/dotfiles"
-  version "2.0.10"
+  version "2.0.11"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aogallo/dotfiles/releases/download/v2.0.10/dotfiles-installer-darwin-arm64"
-      sha256 "f3ee3663737d92a9e6217fcad960dac6d2eae0aefdb696704019e3b3962dfcbe"
+      url "https://github.com/aogallo/dotfiles/releases/download/v2.0.11/dotfiles-installer-darwin-arm64"
+      sha256 "71da47c5b393f76883e5ab3a880abc77149bc2c7e0bb2cb82816100f3c6f5d2f"
 
       def install
         bin.install "dotfiles-installer-darwin-arm64" => "dotfiles-installer"
@@ -19,8 +19,8 @@ class DotfilesInstaller < Formula
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/aogallo/dotfiles/releases/download/v2.0.10/dotfiles-installer-darwin-amd64"
-      sha256 "4faf7d7f3c1103ef27f02af540ba77961d5a331ec4598fd19e00b1556ff606e4"
+      url "https://github.com/aogallo/dotfiles/releases/download/v2.0.11/dotfiles-installer-darwin-amd64"
+      sha256 "ebe8f0250a481c7c6468526f93343074da1ade47bc2e3a8a89f0520e971eaf54"
 
       def install
         bin.install "dotfiles-installer-darwin-amd64" => "dotfiles-installer"
